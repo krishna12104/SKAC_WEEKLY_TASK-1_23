@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(23, 164, 26);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background-color:lightseagreen;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color:black;
+}
+
+h2 {
+    color: black;
+    margin-top: 25px;
+}
+
+p {
+    color:black;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+img {
+    display: block;
+    margin: 15px auto;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.contact {
+    background-color: lightblue;
+    padding: 15px;
+    margin-top: 30px;
+}
